@@ -29,6 +29,6 @@
 	+ Adequate styling
 	+ Smooth, bug-free navigation
 	+ Adequate and appropriate seeds to demonstrate the feature
-BONUSES: If time allows
+- BONUSES: If time allows
 	* Bonus: Google Map API showing events based on location
 	* Bonus: Suggestions based on event details and user profiles
