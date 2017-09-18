@@ -1,1 +1,1 @@
-![](https://github.com/jbieze/twsclone/blob/master/Wireframes/TWSClone%20Wireframe.xd)
+[Wireframes](https://xd.adobe.com/view/d69350e8-e5c5-43dc-b385-1342c476005f/)
