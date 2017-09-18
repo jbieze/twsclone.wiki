@@ -11,6 +11,7 @@
 * `INDEX api/events` - shows all events for selected home city (filtered by `data`/`params`)
 * `GET /api/events/{id}` shows selected event
 * `POST /api/events/` - signs `user` up for selected `event`
+* `GET /api/events/new` - creates a new `event` for a `user` to host
 ---
 ## Frontend Routes
   
