@@ -2,6 +2,9 @@
   
 ### `users`
 * `POST /api/users` - sign up
+### `session`
+* `POST api/session/` - log in
+* `DELETE api/session/:id` - log out
 ### `cities`
 * `INDEX api/cities` - shows all available `cities` if `user` has not selected home city
 * `GET /api/cities/:id` - shows selected home city
