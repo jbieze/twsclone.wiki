@@ -85,7 +85,6 @@
             attendee_id: 3
             event_id: 3
           },
-        }
         },
       },
       errors: {
