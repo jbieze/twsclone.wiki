@@ -49,6 +49,43 @@
             attendee_id: 2, 3
             location: "Stumptown Coffee Roasters, PDX"
           },
+        join: {
+          1: {
+            id: 1,
+            attendee_id: 1,
+            event_id: 1
+          },
+          2: {
+            id: 2,
+            attendee_id: 1,
+            event_id: 2
+          },
+          3: {
+            id: 2,
+            attendee_id: 2,
+            event_id: 2
+          },
+          4: {
+            id: 4,
+            attendee_id: 3,
+            event_id: 2
+          },
+          5: {
+            id: 5,
+            attendee_id: 1,
+            event_id: 3
+          },
+          6: {
+            id: 6,
+            attendee_id: 2,
+            event_id: 3
+          },
+          7: {
+            id: 7,
+            attendee_id: 3
+            event_id: 3
+          },
+        }
         },
       },
       errors: {
