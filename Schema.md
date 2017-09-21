@@ -4,9 +4,10 @@
 | `id`              | integer   | not null, primary key       |
 | `username`        | string    | not null, add_index         |
 | `email`           | string    | not null, add_index         |
-| `img_url`         | string    | not null                    |
+| `img_url`         | string    |                             |
 | `password_digest` | string    | not null                    |
 | `session_token`   | string    | not null, unique, add_index |
+| `city_id`         | integer   |                             |
 | `created_at`      | datetime  | not null                    |
 | `updated_at`      | datetime  | not null                    |
 ---
