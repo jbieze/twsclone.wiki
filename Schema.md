@@ -10,6 +10,7 @@
 | `city_id`         | integer   |                             |
 | `created_at`      | datetime  | not null                    |
 | `updated_at`      | datetime  | not null                    |
+* `city_id` references whichever `city` the `user` has selected as home
 ---
 ## `cities`
 | Column Name       | Data Type | DB-Level Constraints        |
