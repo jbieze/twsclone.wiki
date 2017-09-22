@@ -19,7 +19,6 @@
 | `name`            | string    | not null, add_index         |
 | `created_at`      | datetime  | not null                    |
 | `updated_at`      | datetime  | not null                    |
-* `user_id` references any `User`s who have set `city` as home city
 ---
 ## `events`
 | Column Name       | Data Type | DB-Level Constraints        |
