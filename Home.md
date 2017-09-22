@@ -2,7 +2,7 @@ Welcome to the TWSClone wiki!
 
 # TWSClone proposal
 
-[TWSClone Heroku]()
+[TWSClone Heroku](https://tws-clone.herokuapp.com/)
 
 + [MVP List](mvp-list)
 + [Schema](schema)
