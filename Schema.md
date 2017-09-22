@@ -17,7 +17,6 @@
 |-------------------|-----------|-----------------------------|
 | `id`              | integer   | not null, primary key       |
 | `name`            | string    | not null, add_index         |
-| `user_id`         | integer   | not null, add_index         |
 | `created_at`      | datetime  | not null                    |
 | `updated_at`      | datetime  | not null                    |
 * `user_id` references any `User`s who have set `city` as home city
